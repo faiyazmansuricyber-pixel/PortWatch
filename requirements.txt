@@ -1,0 +1,2 @@
+# PortWatch core uses only the Python standard library.
+pytest>=8.0

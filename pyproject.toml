@@ -1,0 +1,24 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "portwatch"
+version = "2.3.0"
+description = "An approachable network port scanner and change monitor"
+requires-python = ">=3.10"
+license = { text = "MIT" }
+readme = "README.md"
+dependencies = []
+
+[project.optional-dependencies]
+raw = ["scapy>=2.5"]
+
+[project.scripts]
+portwatch = "portwatch.cli:main"
+
+[tool.setuptools]
+packages = ["portwatch", "portwatch.checks"]
+
+[tool.setuptools.package-data]
+portwatch = ["oui.json", "signatures.json", "fingerprints.json", "cve_hints.json", "default_credentials.json"]
